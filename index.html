@@ -3,8 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>computerphysicslab — projects</title>
-<meta name="description" content="Public projects and live demos by computerphysicslab.">
+<title>Juan Ignacio Pérez Sacristán | computerphysicslab</title>
+<meta name="description" content="Theoretical physicist, science communicator, teacher and open-source developer. Live demos, teaching notes and public code by computerphysicslab.">
+<link rel="canonical" href="https://computerphysicslab.github.io/">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="computerphysicslab">
+<meta property="og:title" content="Juan Ignacio Pérez Sacristán | computerphysicslab">
+<meta property="og:description" content="Live demos, Mathematics teaching notes and open-source tools by a theoretical physicist and science communicator.">
+<meta property="og:url" content="https://computerphysicslab.github.io/">
+<meta property="og:image" content="https://computerphysicslab.github.io/assets/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dark preview card with the computerphysicslab title and the words Physics, Teaching and Open source">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Juan Ignacio Pérez Sacristán | computerphysicslab">
+<meta name="twitter:description" content="Live demos, Mathematics teaching notes and open-source tools.">
+<meta name="twitter:image" content="https://computerphysicslab.github.io/assets/og-preview.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Juan Ignacio Pérez Sacristán",
+  "alternateName": "computerphysicslab",
+  "jobTitle": "Theoretical physicist, science communicator and teacher",
+  "url": "https://computerphysicslab.github.io/",
+  "sameAs": ["https://github.com/computerphysicslab"]
+}
+</script>
 <style>
   :root {
     color-scheme: dark;
@@ -26,17 +55,23 @@
   ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
   li {
     background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
-    padding: .7rem; display: grid; grid-template-columns: 168px 1fr;
-    gap: 1rem; align-items: center;
+    padding: .7rem;
   }
+  .card {
+    display: grid; grid-template-columns: 168px 1fr;
+    gap: 1rem; align-items: center; color: inherit; text-decoration: none;
+  }
+  .card:hover, .card:focus-visible { text-decoration: none; }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .thumb {
     display: block; width: 168px; aspect-ratio: 8 / 5; object-fit: cover;
     border-radius: 6px; border: 1px solid var(--line); background: #0a1016;
   }
   a { color: var(--accent); text-decoration: none; }
   a:hover, a:focus-visible { text-decoration: underline; }
-  a:hover .thumb, a:focus-visible .thumb { border-color: var(--accent); }
-  .name { font-weight: 650; font-size: 1.05rem; }
+  .card:hover .thumb, .card:focus-visible .thumb { border-color: var(--accent); }
+  .card:hover .name, .card:focus-visible .name { text-decoration: underline; }
+  .name { color: var(--accent); font-weight: 650; font-size: 1.05rem; }
   .tag {
     display: inline-block; margin-left: .45rem; padding: .05rem .4rem;
     border: 1px solid var(--accent); border-radius: 4px;
@@ -47,7 +82,7 @@
   @media (max-width: 600px) {
     main { padding-top: 2rem; }
     h1 { font-size: 1.7rem; }
-    li { grid-template-columns: 1fr; gap: .7rem; }
+    .card { grid-template-columns: 1fr; gap: .7rem; }
     .thumb { width: 100%; max-height: 180px; }
   }
 </style>
@@ -61,57 +96,71 @@
   <h2>Play and explore</h2>
   <ul>
     <li>
-      <img class="thumb" src="assets/harrier-patrol.svg" alt="Harrier Patrol: a jet crossing the sea towards an aircraft carrier" width="168" height="105" loading="lazy">
-      <div>
-        <a class="name" href="https://computerphysicslab.github.io/harrier-patrol/">Harrier Patrol<span class="tag">PLAY</span></a>
-        <span class="desc">A self-contained VTOL arcade game: one HTML file, no install, works offline.</span>
-      </div>
+      <a class="card" href="https://computerphysicslab.github.io/harrier-patrol/" aria-label="Harrier Patrol: play the game">
+        <img class="thumb" src="assets/harrier-patrol.svg" alt="Harrier Patrol: a jet crossing the sea towards an aircraft carrier" width="168" height="105" loading="eager" fetchpriority="high" decoding="async">
+        <span class="card-body">
+          <span class="name">Harrier Patrol <span class="tag" aria-hidden="true">PLAY</span></span>
+          <span class="desc">A self-contained VTOL arcade game: one HTML file, no install, works offline.</span>
+        </span>
+      </a>
     </li>
     <li>
-      <img class="thumb" src="assets/mathematics.svg" alt="Mathematics notes: graphs, geometry and formulas" width="168" height="105" loading="lazy">
-      <div>
-        <a class="name" href="https://computerphysicslab.github.io/master-profesorado-matematicas/">Mathematics teaching notes</a>
-        <span class="desc">Secondary-school Mathematics materials, activities and PBL resources (in Spanish).</span>
-      </div>
+      <a class="card" href="https://computerphysicslab.github.io/master-profesorado-matematicas/" aria-label="Mathematics teaching notes: open the notes">
+        <img class="thumb" src="assets/mathematics.svg" alt="Mathematics notes: graphs, geometry and formulas" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">Mathematics teaching notes</span>
+          <span class="desc">Secondary-school Mathematics materials, activities and PBL resources (in Spanish).</span>
+        </span>
+      </a>
     </li>
     <li>
-      <img class="thumb" src="assets/crypto-charts.svg" alt="Crypto Charts: candlestick chart with moving average and RSI" width="168" height="105" loading="lazy">
-      <div>
-        <a class="name" href="https://computerphysicslab.github.io/webcharts/">Crypto Charts</a>
-        <span class="desc">Multi-provider chart viewer with cached windows, RSI and two-asset comparison.</span>
-      </div>
+      <a class="card" href="https://computerphysicslab.github.io/webcharts/" aria-label="Crypto Charts: open the chart viewer">
+        <img class="thumb" src="assets/crypto-charts.svg" alt="Crypto Charts: candlestick chart with moving average and RSI" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">Crypto Charts</span>
+          <span class="desc">Multi-provider chart viewer with cached windows, RSI and two-asset comparison.</span>
+        </span>
+      </a>
     </li>
     <li>
-      <img class="thumb" src="assets/flashcards.svg" alt="English flashcards: a word card and a CEFR level scale" width="168" height="105" loading="lazy">
-      <div>
-        <a class="name" href="https://computerphysicslab.github.io/English-vocabulary-flashcards/">English vocabulary flashcards</a>
-        <span class="desc">Image-based word quiz with a CEFR level estimate from A1 to C2.</span>
-      </div>
+      <a class="card" href="https://computerphysicslab.github.io/English-vocabulary-flashcards/" aria-label="English vocabulary flashcards: start the quiz">
+        <img class="thumb" src="assets/flashcards.svg" alt="English flashcards: a word card and a CEFR level scale" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">English vocabulary flashcards</span>
+          <span class="desc">Image-based word quiz with a CEFR level estimate from A1 to C2.</span>
+        </span>
+      </a>
     </li>
   </ul>
 
   <h2>Code on GitHub</h2>
   <ul>
     <li>
-      <img class="thumb" src="assets/skystacker.svg" alt="SkyStacker: annotated image of the Andromeda galaxy" width="168" height="105" loading="lazy">
-      <div>
-        <a class="name" href="https://github.com/computerphysicslab/skystacker">SkyStacker</a>
-        <span class="desc">Fast Go CLI for astronomical image stacking and processing.</span>
-      </div>
+      <a class="card" href="https://github.com/computerphysicslab/skystacker" aria-label="SkyStacker: open the GitHub repository">
+        <img class="thumb" src="assets/skystacker.svg" alt="SkyStacker: annotated image of the Andromeda galaxy" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">SkyStacker</span>
+          <span class="desc">Fast Go CLI for astronomical image stacking and processing.</span>
+        </span>
+      </a>
     </li>
     <li>
-      <img class="thumb" src="assets/astrostudio.svg" alt="AstroStudio desktop app with image preview, histogram and job queue" width="168" height="105" loading="lazy">
-      <div>
-        <a class="name" href="https://github.com/computerphysicslab/AstroStudio">AstroStudio</a>
-        <span class="desc">GTK desktop front-end for astronomical and photographic CLI backends.</span>
-      </div>
+      <a class="card" href="https://github.com/computerphysicslab/AstroStudio" aria-label="AstroStudio: open the GitHub repository">
+        <img class="thumb" src="assets/astrostudio.svg" alt="AstroStudio desktop app with image preview, histogram and job queue" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">AstroStudio</span>
+          <span class="desc">GTK desktop front-end for astronomical and photographic CLI backends.</span>
+        </span>
+      </a>
     </li>
     <li>
-      <img class="thumb" src="assets/gocrawler.svg" alt="goCrawler: a web graph being crawled into a curated corpus" width="168" height="105" loading="lazy">
-      <div>
-        <a class="name" href="https://github.com/computerphysicslab/goCrawler">goCrawler</a>
-        <span class="desc">Topic-restricted crawler that builds curated text corpora with a local SQLite cache.</span>
-      </div>
+      <a class="card" href="https://github.com/computerphysicslab/goCrawler" aria-label="goCrawler: open the GitHub repository">
+        <img class="thumb" src="assets/gocrawler.svg" alt="goCrawler: a web graph being crawled into a curated corpus" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">goCrawler</span>
+          <span class="desc">Topic-restricted crawler that builds curated text corpora with a local SQLite cache.</span>
+        </span>
+      </a>
     </li>
   </ul>
 
