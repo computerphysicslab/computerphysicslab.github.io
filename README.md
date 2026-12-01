@@ -24,6 +24,7 @@ contact" links only to GitHub and LinkedIn — do not add a cleartext email addr
 The head carries per-scheme `theme-color`, favicons (`favicon.svg`, `favicon-32.png`,
 `favicon-180.png`), Open Graph/Twitter metadata pointing at `assets/og-preview.png` (1200x630,
 generated locally with Pillow) and a JSON-LD `Person` block with GitHub and LinkedIn as `sameAs`.
+Each page declares its own `og:locale` and the sibling language through `og:locale:alternate`.
 If the name, description or site URL changes, update every occurrence in both pages. The palette
 follows `prefers-color-scheme` (dark by default, light variant) and cards stay compact at 390 px.
 Both pages start with a keyboard-only skip link to `#main`. `robots.txt` and `sitemap.xml` list
