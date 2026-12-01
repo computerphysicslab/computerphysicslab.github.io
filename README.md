@@ -29,9 +29,7 @@ follows `prefers-color-scheme` (dark by default, light variant) and cards stay c
 Both pages start with a keyboard-only skip link to `#main`. `robots.txt` and `sitemap.xml` list
 the two localised URLs; update `lastmod` when either page changes. There is no executable
 JavaScript, Jekyll, build step, secrets or external assets; `.nojekyll` keeps the static files
-untouched. Both pages end with a dated `<h2>Latest updates</h2>` section (`<ul class="updates">`)
-listing recent changes with `<time>` dates; keep the same entries on both pages and add a new one
-at the top when the site changes. Then commit and push to `main`.
+untouched. Then commit and push to `main`.
 
 Pages source: **Settings → Pages → Build and deployment → Deploy from a branch → main / (root)**.
 
