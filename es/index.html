@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Ignacio Pérez Sacristán | computerphysicslab</title>
+<meta name="description" content="Físico teórico, divulgador científico, docente de secundaria y desarrollador de código abierto. Demos, apuntes docentes y código público de computerphysicslab.">
+<link rel="canonical" href="https://computerphysicslab.github.io/es/">
+<link rel="alternate" hreflang="en" href="https://computerphysicslab.github.io/">
+<link rel="alternate" hreflang="es" href="https://computerphysicslab.github.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://computerphysicslab.github.io/">
+<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fa" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="computerphysicslab">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Juan Ignacio Pérez Sacristán | computerphysicslab">
+<meta property="og:description" content="Demos interactivas, apuntes de Matemáticas y herramientas de código abierto de un físico teórico y divulgador científico.">
+<meta property="og:url" content="https://computerphysicslab.github.io/es/">
+<meta property="og:image" content="https://computerphysicslab.github.io/assets/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tarjeta oscura de vista previa con el título computerphysicslab y las palabras Física, Enseñanza y Código abierto">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Juan Ignacio Pérez Sacristán | computerphysicslab">
+<meta name="twitter:description" content="Demos interactivas, apuntes de Matemáticas y herramientas de código abierto.">
+<meta name="twitter:image" content="https://computerphysicslab.github.io/assets/og-preview.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Juan Ignacio Pérez Sacristán",
+  "alternateName": "computerphysicslab",
+  "jobTitle": "Físico teórico, divulgador científico y docente",
+  "url": "https://computerphysicslab.github.io/es/",
+  "sameAs": [
+    "https://github.com/computerphysicslab",
+    "https://www.linkedin.com/in/semanticwebarchitect/"
+  ]
+}
+</script>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #0d1117; --panel: #161b22; --line: #30363d;
+    --ink: #e6edf3; --muted: #9da7b3; --accent: #58d5e0;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+      --bg: #f6f8fa; --panel: #ffffff; --line: #d0d7de;
+      --ink: #1f2328; --muted: #57606a; --accent: #0969da;
+    }
+    .thumb { background: #eef1f4; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 900px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; margin: 0 0 .3rem; letter-spacing: .02em; }
+  p { margin: 0 0 1rem; }
+  .lead { color: var(--muted); margin: 0 0 .8rem; }
+  .lang { font-size: .85rem; color: var(--muted); margin: 0 0 2rem; }
+  h2 {
+    font-size: .95rem; text-transform: uppercase; letter-spacing: .14em;
+    color: var(--accent); margin: 2.5rem 0 1rem;
+  }
+  ul.cards, ul.plain { list-style: none; margin: 0; padding: 0; }
+  ul.cards { display: grid; gap: .8rem; }
+  ul.cards li {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: .7rem;
+  }
+  ul.plain { display: grid; gap: .45rem; color: var(--muted); font-size: .92rem; }
+  ul.plain li { padding: 0; }
+  ul.plain a { font-weight: 650; }
+  .card {
+    display: grid; grid-template-columns: 168px 1fr;
+    gap: 1rem; align-items: center; color: inherit; text-decoration: none;
+  }
+  .card:hover, .card:focus-visible { text-decoration: none; }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .thumb {
+    display: block; width: 168px; aspect-ratio: 8 / 5; object-fit: cover;
+    border-radius: 6px; border: 1px solid var(--line); background: #0a1016;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  .skip { position: absolute; left: -9999px; top: 0; }
+  .skip:focus {
+    left: 1rem; top: 1rem; z-index: 10; padding: .5rem .8rem;
+    background: var(--panel); border: 1px solid var(--accent); border-radius: 6px;
+  }
+  .card:hover .thumb, .card:focus-visible .thumb { border-color: var(--accent); }
+  .card:hover .name, .card:focus-visible .name { text-decoration: underline; }
+  .name { color: var(--accent); font-weight: 650; font-size: 1.05rem; }
+  .tag {
+    display: inline-block; margin-left: .45rem; padding: .05rem .4rem;
+    border: 1px solid var(--accent); border-radius: 4px;
+    font-size: .62rem; letter-spacing: .1em; vertical-align: .15em;
+  }
+  .desc { display: block; color: var(--muted); font-size: .9rem; margin-top: .2rem; }
+  footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1rem; color: var(--muted); font-size: .85rem; }
+  @media (max-width: 600px) {
+    main { padding-top: 2rem; }
+    h1 { font-size: 1.7rem; }
+    ul.cards .card { grid-template-columns: 104px 1fr; gap: .8rem; align-items: start; }
+    ul.cards .thumb { width: 104px; }
+    ul.cards .name { font-size: 1rem; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<main id="main">
+  <h1>computerphysicslab</h1>
+  <p class="lead">Físico teórico, divulgador científico, docente de secundaria y desarrollador de código abierto.
+    Demos, apuntes docentes y código público.</p>
+  <nav class="lang" aria-label="Idioma"><a href="../" lang="en" hreflang="en">English</a> · <span aria-current="page">Español</span></nav>
+
+  <h2>Juega y explora</h2>
+  <ul class="cards">
+    <li>
+      <a class="card" href="https://computerphysicslab.github.io/harrier-patrol/" aria-label="Harrier Patrol: jugar">
+        <img class="thumb" src="../assets/harrier-patrol.svg" alt="Harrier Patrol: un avión sobre el mar rumbo a un portaaviones" width="168" height="105" loading="eager" fetchpriority="high" decoding="async">
+        <span class="card-body">
+          <span class="name">Harrier Patrol <span class="tag" aria-hidden="true">JUGAR</span></span>
+          <span class="desc">Un juego arcade de despegue vertical en un solo archivo HTML: sin instalación y funciona sin conexión.</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://computerphysicslab.github.io/master-profesorado-matematicas/" aria-label="Apuntes de Matemáticas: abrir los apuntes">
+        <img class="thumb" src="../assets/mathematics.svg" alt="Apuntes de Matemáticas: gráficos, geometría y fórmulas" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">Apuntes de Matemáticas</span>
+          <span class="desc">Materiales de Matemáticas de secundaria, actividades y recursos de ABP (en español).</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://computerphysicslab.github.io/webcharts/" aria-label="Crypto Charts: abrir el visor de gráficos">
+        <img class="thumb" src="../assets/crypto-charts.svg" alt="Crypto Charts: gráfico de velas con media móvil y RSI" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">Crypto Charts</span>
+          <span class="desc">Visor de gráficos con varios proveedores, ventanas en caché, RSI y comparación de dos activos.</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://computerphysicslab.github.io/English-vocabulary-flashcards/" aria-label="Flashcards de vocabulario inglés: empezar el cuestionario">
+        <img class="thumb" src="../assets/flashcards.svg" alt="Flashcards de inglés: una tarjeta de palabra y la escala MCER" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">Flashcards de vocabulario inglés</span>
+          <span class="desc">Cuestionario de palabras con imágenes y estimación del nivel MCER de A1 a C2.</span>
+        </span>
+      </a>
+    </li>
+  </ul>
+
+  <h2>Código en GitHub</h2>
+  <ul class="cards">
+    <li>
+      <a class="card" href="https://github.com/computerphysicslab/skystacker" aria-label="SkyStacker: abrir el repositorio en GitHub">
+        <img class="thumb" src="../assets/skystacker.svg" alt="SkyStacker: imagen anotada de la galaxia de Andrómeda" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">SkyStacker</span>
+          <span class="desc">CLI en Go para apilar y procesar imágenes astronómicas.</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://github.com/computerphysicslab/AstroStudio" aria-label="AstroStudio: abrir el repositorio en GitHub">
+        <img class="thumb" src="../assets/astrostudio.svg" alt="AstroStudio: aplicación con vista previa, histograma y cola de trabajos" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">AstroStudio</span>
+          <span class="desc">Interfaz GTK para herramientas de línea de comandos de astronomía y fotografía.</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="https://github.com/computerphysicslab/goCrawler" aria-label="goCrawler: abrir el repositorio en GitHub">
+        <img class="thumb" src="../assets/gocrawler.svg" alt="goCrawler: un grafo web convertido en un corpus curado" width="168" height="105" loading="lazy" decoding="async">
+        <span class="card-body">
+          <span class="name">goCrawler</span>
+          <span class="desc">Rastreador por temas que crea corpus de texto curados con caché local SQLite.</span>
+        </span>
+      </a>
+    </li>
+  </ul>
+
+  <h2>Más código</h2>
+  <ul class="plain">
+    <li><a href="https://github.com/computerphysicslab/goLang-Topics">goLang-Topics</a> — busca repositorios de GitHub por tema.</li>
+    <li><a href="https://github.com/computerphysicslab/goDebug">goDebug</a> — muestra estructuras de datos Go anidadas de forma legible.</li>
+    <li><a href="https://github.com/computerphysicslab/goLang-Hiragana">goLang-Hiragana</a> — herramienta en Go para aprender hiragana.</li>
+    <li><a href="https://github.com/computerphysicslab/goPackages">goPackages</a> — pequeños experimentos con paquetes Go.</li>
+    <li><a href="https://github.com/computerphysicslab/pythonAstroPix">pythonAstroPix</a> — herramientas de astrofotografía en Python.</li>
+    <li><a href="https://github.com/computerphysicslab/Physics-Agglomerative-Hierarchical-Clustering">Physics clustering</a> — minería de datos con métodos inspirados en la física.</li>
+    <li><a href="https://github.com/computerphysicslab/Heikin-Ashi-Alert">Heikin-Ashi Alert</a> — alertas de tendencias cripto en tiempo real.</li>
+    <li><a href="https://github.com/computerphysicslab/hsap">hsap</a> — experimentos de código abierto sobre HSAP.</li>
+    <li><a href="https://github.com/computerphysicslab/Ethereum">Ethereum research</a> — primeros trabajos sobre stablecoins (archivado).</li>
+  </ul>
+
+  <h2>Sobre mí y contacto</h2>
+  <p>Soy físico teórico, divulgador científico y docente de secundaria. Desarrollo herramientas abiertas
+    para astronomía, enseñanza y datos, y publico los materiales que uso en clase.</p>
+  <p>Puedes encontrarme en <a href="https://github.com/computerphysicslab">GitHub</a> y
+    <a href="https://www.linkedin.com/in/semanticwebarchitect/">LinkedIn</a>.</p>
+
+  <footer>
+    Sitio estático sin rastreo, cookies, recursos externos ni proceso de compilación; las miniaturas son SVG originales locales.
+    <a href="https://github.com/computerphysicslab">Perfil en GitHub</a>.
+  </footer>
+</main>
+</body>
+</html>

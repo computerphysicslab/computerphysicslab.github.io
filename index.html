@@ -6,12 +6,17 @@
 <title>Juan Ignacio Pérez Sacristán | computerphysicslab</title>
 <meta name="description" content="Theoretical physicist, science communicator, teacher and open-source developer. Live demos, teaching notes and public code by computerphysicslab.">
 <link rel="canonical" href="https://computerphysicslab.github.io/">
-<meta name="theme-color" content="#0d1117">
+<link rel="alternate" hreflang="en" href="https://computerphysicslab.github.io/">
+<link rel="alternate" hreflang="es" href="https://computerphysicslab.github.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://computerphysicslab.github.io/">
+<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fa" media="(prefers-color-scheme: light)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="favicon-180.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="computerphysicslab">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="Juan Ignacio Pérez Sacristán | computerphysicslab">
 <meta property="og:description" content="Live demos, Mathematics teaching notes and open-source tools by a theoretical physicist and science communicator.">
 <meta property="og:url" content="https://computerphysicslab.github.io/">
@@ -31,14 +36,25 @@
   "alternateName": "computerphysicslab",
   "jobTitle": "Theoretical physicist, science communicator and teacher",
   "url": "https://computerphysicslab.github.io/",
-  "sameAs": ["https://github.com/computerphysicslab"]
+  "sameAs": [
+    "https://github.com/computerphysicslab",
+    "https://www.linkedin.com/in/semanticwebarchitect/"
+  ]
 }
 </script>
 <style>
   :root {
-    color-scheme: dark;
+    color-scheme: light dark;
     --bg: #0d1117; --panel: #161b22; --line: #30363d;
     --ink: #e6edf3; --muted: #9da7b3; --accent: #58d5e0;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: light;
+      --bg: #f6f8fa; --panel: #ffffff; --line: #d0d7de;
+      --ink: #1f2328; --muted: #57606a; --accent: #0969da;
+    }
+    .thumb { background: #eef1f4; }
   }
   * { box-sizing: border-box; }
   body {
@@ -47,16 +63,22 @@
   }
   main { max-width: 900px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
   h1 { font-size: 2rem; margin: 0 0 .3rem; letter-spacing: .02em; }
-  .lead { color: var(--muted); margin: 0 0 2rem; }
+  p { margin: 0 0 1rem; }
+  .lead { color: var(--muted); margin: 0 0 .8rem; }
+  .lang { font-size: .85rem; color: var(--muted); margin: 0 0 2rem; }
   h2 {
     font-size: .95rem; text-transform: uppercase; letter-spacing: .14em;
     color: var(--accent); margin: 2.5rem 0 1rem;
   }
-  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
-  li {
+  ul.cards, ul.plain { list-style: none; margin: 0; padding: 0; }
+  ul.cards { display: grid; gap: .8rem; }
+  ul.cards li {
     background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
     padding: .7rem;
   }
+  ul.plain { display: grid; gap: .45rem; color: var(--muted); font-size: .92rem; }
+  ul.plain li { padding: 0; }
+  ul.plain a { font-weight: 650; }
   .card {
     display: grid; grid-template-columns: 168px 1fr;
     gap: 1rem; align-items: center; color: inherit; text-decoration: none;
@@ -69,6 +91,11 @@
   }
   a { color: var(--accent); text-decoration: none; }
   a:hover, a:focus-visible { text-decoration: underline; }
+  .skip { position: absolute; left: -9999px; top: 0; }
+  .skip:focus {
+    left: 1rem; top: 1rem; z-index: 10; padding: .5rem .8rem;
+    background: var(--panel); border: 1px solid var(--accent); border-radius: 6px;
+  }
   .card:hover .thumb, .card:focus-visible .thumb { border-color: var(--accent); }
   .card:hover .name, .card:focus-visible .name { text-decoration: underline; }
   .name { color: var(--accent); font-weight: 650; font-size: 1.05rem; }
@@ -82,19 +109,22 @@
   @media (max-width: 600px) {
     main { padding-top: 2rem; }
     h1 { font-size: 1.7rem; }
-    .card { grid-template-columns: 1fr; gap: .7rem; }
-    .thumb { width: 100%; max-height: 180px; }
+    ul.cards .card { grid-template-columns: 104px 1fr; gap: .8rem; align-items: start; }
+    ul.cards .thumb { width: 104px; }
+    ul.cards .name { font-size: 1rem; }
   }
 </style>
 </head>
 <body>
-<main>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
   <h1>computerphysicslab</h1>
   <p class="lead">Theoretical physicist, science communicator, teacher and open-source developer.
-    Live demos and public code.</p>
+    Live demos, teaching notes and public code.</p>
+  <nav class="lang" aria-label="Language"><a href="es/" lang="es" hreflang="es">Español</a> · <span aria-current="page">English</span></nav>
 
   <h2>Play and explore</h2>
-  <ul>
+  <ul class="cards">
     <li>
       <a class="card" href="https://computerphysicslab.github.io/harrier-patrol/" aria-label="Harrier Patrol: play the game">
         <img class="thumb" src="assets/harrier-patrol.svg" alt="Harrier Patrol: a jet crossing the sea towards an aircraft carrier" width="168" height="105" loading="eager" fetchpriority="high" decoding="async">
@@ -134,7 +164,7 @@
   </ul>
 
   <h2>Code on GitHub</h2>
-  <ul>
+  <ul class="cards">
     <li>
       <a class="card" href="https://github.com/computerphysicslab/skystacker" aria-label="SkyStacker: open the GitHub repository">
         <img class="thumb" src="assets/skystacker.svg" alt="SkyStacker: annotated image of the Andromeda galaxy" width="168" height="105" loading="lazy" decoding="async">
@@ -163,6 +193,25 @@
       </a>
     </li>
   </ul>
+
+  <h2>More code</h2>
+  <ul class="plain">
+    <li><a href="https://github.com/computerphysicslab/goLang-Topics">goLang-Topics</a> — search GitHub repositories by topic.</li>
+    <li><a href="https://github.com/computerphysicslab/goDebug">goDebug</a> — pretty-print nested Go data structures.</li>
+    <li><a href="https://github.com/computerphysicslab/goLang-Hiragana">goLang-Hiragana</a> — a Go tool for learning Hiragana.</li>
+    <li><a href="https://github.com/computerphysicslab/goPackages">goPackages</a> — small Go package experiments.</li>
+    <li><a href="https://github.com/computerphysicslab/pythonAstroPix">pythonAstroPix</a> — Python astrophotography toolkit.</li>
+    <li><a href="https://github.com/computerphysicslab/Physics-Agglomerative-Hierarchical-Clustering">Physics clustering</a> — data mining with physics-inspired methods.</li>
+    <li><a href="https://github.com/computerphysicslab/Heikin-Ashi-Alert">Heikin-Ashi Alert</a> — real-time crypto trend alerts.</li>
+    <li><a href="https://github.com/computerphysicslab/hsap">hsap</a> — open-source HSAP experiments.</li>
+    <li><a href="https://github.com/computerphysicslab/Ethereum">Ethereum research</a> — early stablecoin work (archived).</li>
+  </ul>
+
+  <h2>About and contact</h2>
+  <p>I am a theoretical physicist, science communicator and secondary-school teacher. I build open
+    tools for astronomy, teaching and data, and publish the materials I use in class.</p>
+  <p>Find me on <a href="https://github.com/computerphysicslab">GitHub</a> and
+    <a href="https://www.linkedin.com/in/semanticwebarchitect/">LinkedIn</a>.</p>
 
   <footer>
     Static site with no tracking, cookies, external assets or build step; thumbnails are original local SVGs.
